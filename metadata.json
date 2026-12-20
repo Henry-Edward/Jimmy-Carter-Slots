@@ -1,0 +1,6 @@
+{
+  "name": "Plains Yield",
+  "description": "A retro Jimmy Carter peanut farm slot machine inside a classic 2007 mobile OS shell, with archival deep cuts, synthesized sounds, pretend store prompts, and a surprise 1x1 block minigame.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
